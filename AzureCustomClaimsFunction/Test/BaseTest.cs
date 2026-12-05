@@ -28,6 +28,7 @@ namespace FedEntraToolkit.Test
         {
             _configuration = new ConfigurationBuilder()
                 .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true)
+                .AddUserSecrets<BaseTest>()
                 //.AddJsonFile("appsettings.local.json", optional: true, reloadOnChange: true)
             .Build();
         }
@@ -36,10 +37,11 @@ namespace FedEntraToolkit.Test
             var scopes = new[] { "https://graph.microsoft.com/.default" };
 
             // Values from app registration
-            var clientId = _configuration.GetValue<string>("Values:ClientId"); 
+            var clientId = _configuration.GetValue<string>("Values:ClientId");
             var tenantId = _configuration.GetValue<string>("Values:TenantId");
             var clientSecret = _configuration.GetValue<string>("Values:ClientSecret");
 
+            //var clientId = 
             // Claim Settings
             
 

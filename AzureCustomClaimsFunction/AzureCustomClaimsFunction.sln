@@ -5,14 +5,6 @@ VisualStudioVersion = 18.0.11222.15
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Test", "Test\Test.csproj", "{966FF0D0-4CF8-4018-8AFB-D1A96E8DBF17}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{F1A5E675-D955-4A8D-98C4-A0FCF3FB230C}"
-	ProjectSection(SolutionItems) = preProject
-		Install.txt = Install.txt
-		main.bicep = main.bicep
-		main.parameters.json = main.parameters.json
-		slask.bicep = slask.bicep
-	EndProjectSection
-EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Scripts", "Scripts", "{ED1F1F1E-3AD1-4708-ADAE-995A1883B6CD}"
 	ProjectSection(SolutionItems) = preProject
 		Scripts\FunctionSettings.ps1 = Scripts\FunctionSettings.ps1
