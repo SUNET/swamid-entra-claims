@@ -35,7 +35,7 @@ Create function app in Azure Portal
 	- Type the name of the function (EntraCustomClaimsFunction)
 	- Choose Region (North Europe)
 	- Clr-stack -> .NET
-	- Version -> 8 LTS
+	- Version -> -> 10 LTS
 	- Instance size , 2048 MB
 	- Redundance, optional
 3. Storage, reuse or create new
@@ -44,10 +44,11 @@ Create function app in Azure Portal
 	- Activate public access, on
 	- Activate virtual network, off (on if you're using a vn)
 6. Monitoring, Application insights. New or existing, select region
-7. Distribution, ignore
-8. leave default
-9. Tags, default
-10. Review and create
+7. Durable functions, ignore
+8. Distribution, ignore
+9. Authentication, leave default
+10. Tags, default
+11. Review and create
 
 ## Access Rights to GraphAPI
 The function can be run with managed identity or credentials from a app registration
