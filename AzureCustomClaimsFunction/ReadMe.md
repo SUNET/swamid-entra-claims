@@ -25,7 +25,7 @@ No existing function app to deploy to. step 1-2 above
 4. Choose '> Create new function app'
 5. Type the name for the new function
 6. Choose location
-7. Choose Runtime stack -> .Net 8 Isolated
+7. Choose Runtime stack -> .Net 10 Isolated
 8. Select resource authentication type -> Managed Identity
 
 Create function app in Azure Portal
